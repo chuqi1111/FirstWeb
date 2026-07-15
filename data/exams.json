@@ -1,0 +1,33 @@
+{
+  "exams": [
+    {
+      "id": "exam001",
+      "title": "Python基础知识测试",
+      "description": "测试Python基础语法掌握情况",
+      "duration_minutes": 30,
+      "total_points": 5,
+      "passing_score": 60,
+      "question_ids": [
+        "q001",
+        "q002"
+      ],
+      "is_active": true,
+      "created_at": "2026-07-02T12:26:25.097440"
+    },
+    {
+      "title": "qqq",
+      "description": "qqq",
+      "duration_minutes": 60,
+      "total_points": 6,
+      "passing_score": 60,
+      "question_ids": [
+        "q001",
+        "q002",
+        "q003"
+      ],
+      "is_active": true,
+      "created_at": "2026-07-03T14:27:56.911736",
+      "id": "exam002"
+    }
+  ]
+}

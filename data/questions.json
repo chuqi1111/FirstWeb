@@ -1,0 +1,55 @@
+{
+  "questions": [
+    {
+      "id": "q001",
+      "type": "single_choice",
+      "text": "Python中定义函数的关键字是？",
+      "options": [
+        "def",
+        "function",
+        "define",
+        "func"
+      ],
+      "answer": [
+        "A"
+      ],
+      "points": 2,
+      "category": "Python基础",
+      "difficulty": "easy",
+      "explanation": "Python使用def关键字定义函数"
+    },
+    {
+      "id": "q002",
+      "type": "multiple_choice",
+      "text": "下列哪些是Python数据类型？",
+      "options": [
+        "int",
+        "string",
+        "list",
+        "dict"
+      ],
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "points": 3,
+      "category": "Python基础",
+      "difficulty": "medium",
+      "explanation": "string在Python中是str，不是string"
+    },
+    {
+      "type": "fill_blank",
+      "text": "qqq",
+      "options": [],
+      "answer": [
+        "qqq"
+      ],
+      "points": 1,
+      "category": "qqq",
+      "difficulty": "medium",
+      "explanation": "qqq",
+      "id": "q003"
+    }
+  ]
+}

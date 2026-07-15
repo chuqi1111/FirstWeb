@@ -1,0 +1,49 @@
+{
+  "scores": [
+    {
+      "exam_id": "exam002",
+      "username": "student",
+      "score": 100.0,
+      "total_points": 6,
+      "earned_points": 6,
+      "detailed_results": [
+        {
+          "question_id": "q001",
+          "question_text": "Python中定义函数的关键字是？",
+          "question_type": "single_choice",
+          "user_answer": "A",
+          "correct_answer": "A",
+          "is_correct": true,
+          "points": 2,
+          "earned": 2,
+          "explanation": "Python使用def关键字定义函数"
+        },
+        {
+          "question_id": "q002",
+          "question_text": "下列哪些是Python数据类型？",
+          "question_type": "multiple_choice",
+          "user_answer": "A, C, D",
+          "correct_answer": "A, C, D",
+          "is_correct": true,
+          "points": 3,
+          "earned": 3,
+          "explanation": "string在Python中是str，不是string"
+        },
+        {
+          "question_id": "q003",
+          "question_text": "qqq",
+          "question_type": "fill_blank",
+          "user_answer": "qqq",
+          "correct_answer": "qqq",
+          "is_correct": true,
+          "points": 1,
+          "earned": 1,
+          "explanation": "qqq"
+        }
+      ],
+      "is_passed": true,
+      "id": "score001",
+      "submitted_at": "2026-07-03T14:29:28.751586"
+    }
+  ]
+}
